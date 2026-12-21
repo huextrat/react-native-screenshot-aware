@@ -3841,9 +3841,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@testing-library/react-native@npm:14.1.0":
-  version: 14.1.0
-  resolution: "@testing-library/react-native@npm:14.1.0"
+"@testing-library/react-native@npm:14.1.1":
+  version: 14.1.1
+  resolution: "@testing-library/react-native@npm:14.1.1"
   dependencies:
     jest-matcher-utils: "npm:^30.4.1"
     picocolors: "npm:^1.1.1"
@@ -3857,7 +3857,7 @@ __metadata:
   peerDependenciesMeta:
     jest:
       optional: true
-  checksum: 10/4d0e0e33bfc4ba6b66453bac4e72d34c8a77985a0563673166759b926078bfecfd951e6946cd20ad3978e52d2fa000e5ba863edfa38f6ef8c5a50afe89d8d36a
+  checksum: 10/1f8110cd0aaeaac5b60f965c6b94bab42f3cb891540ea412bc749b90bf78db8cf9523c78ac1f9a81a9aad1c434a7c9fd87b98a745a46a7334b8ef624bdc0e3c3
   languageName: node
   linkType: hard
 
@@ -11672,7 +11672,7 @@ __metadata:
     "@react-native/jest-preset": "npm:0.87.1"
     "@semantic-release/changelog": "npm:7.0.0"
     "@semantic-release/git": "npm:11.0.1"
-    "@testing-library/react-native": "npm:14.1.0"
+    "@testing-library/react-native": "npm:14.1.1"
     "@types/jest": "npm:29.5.14"
     "@types/react": "npm:19.2.18"
     commitlint: "npm:21.2.4"
