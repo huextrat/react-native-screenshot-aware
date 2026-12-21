@@ -39,6 +39,10 @@ or
 npm install react-native-screenshot-aware
 ```
 
+### iOS: CocoaPods or Swift Package Manager
+
+The library ships both a podspec and a `Package.swift`, so it works with CocoaPods and with React Native's Swift Package Manager integration (`npx react-native spm`, React Native 0.87+). With SwiftPM, no extra step is needed: the autolinker picks the package up on its own.
+
 ## Important Notes
 
 ### Android

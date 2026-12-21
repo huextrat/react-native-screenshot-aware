@@ -1,3 +1,5 @@
+#import <Foundation/Foundation.h>
+
 @protocol ScreenshotAwareImplDelegate
 
 - (void)handleEventWithName:(NSString *_Nonnull)name;

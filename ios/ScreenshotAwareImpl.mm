@@ -1,5 +1,6 @@
 #import "ScreenshotAwareImpl.h"
 #import <React/RCTUtils.h>
+#import <UIKit/UIKit.h>
 
 static NSString *const kRNScreenshotAwareEventName = @"ScreenshotAwareEvent";
 
