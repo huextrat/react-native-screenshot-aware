@@ -1,5 +1,11 @@
 # Changelog
 
+# [2.2.0](https://github.com/huextrat/react-native-screenshot-aware/compare/v2.1.3...v2.2.0) (2026-12-21)
+
+### Features
+
+* **ios:** support Swift Package Manager ([#657](https://github.com/huextrat/react-native-screenshot-aware/issues/657)) ([6272ca3](https://github.com/huextrat/react-native-screenshot-aware/commit/6272ca3c75bf10ecd48495a90ede7727c5787685))
+
 ## [2.1.3](https://github.com/huextrat/react-native-screenshot-aware/compare/v2.1.2...v2.1.3) (2026-09-05)
 
 
