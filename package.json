@@ -20,6 +20,7 @@
     "ios",
     "cpp",
     "*.podspec",
+    "Package.swift",
     "!ios/build",
     "!android/build",
     "!android/app/build/**",
@@ -127,6 +128,9 @@
         }
       ]
     ]
+  },
+  "swiftpmConfig": {
+    "name": "ScreenshotAware"
   },
   "codegenConfig": {
     "name": "ScreenshotAwareSpec",
